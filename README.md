@@ -196,7 +196,7 @@ Output:
 data/detailed_matches.csv
 ```
 
-### 3. Collect position statistics
+## 3. Collect position statistics
 
 ```bash
 python -m src.collect_positions --matches 500 --sleep 2
